@@ -33,3 +33,11 @@ Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum &
 Jedes Repo benennt seine eigenen Grenzen ehrlich: was noch *nicht* gelöst ist, steht neben dem, was funktioniert.
 
 🔗 [LinkedIn](https://linkedin.com/in/scotti-frank)
+
+####
+
+#### Wie diese Repositories entwickelt werden
+
+Diese Repositories wurden aus Sicherheitsgründen zunächst in einer isolierten lokalen Umgebung entwickelt. Jedes öffentliche Repository startet mit einem bereinigten Snapshot; es enthält nicht die ursprüngliche private Commit-Historie. Die Weiterentwicklung erfolgt inkrementell in diesen Repositories - mit öffentlicher CI, signierten Commits und Release-Tags. Alle Secrets und umgebungsspezifischen Daten wurden vor der Veröffentlichung entfernt.
+
+**Belege statt Behauptungen:** Entscheidend ist, was tatsächlich läuft - öffentliche CI, Tests, Releases und dokumentierte Grenzen.

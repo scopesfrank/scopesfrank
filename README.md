@@ -33,3 +33,11 @@ Certified AI Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR 
 Each repo states its own limits honestly: what is *not* yet solved is documented next to what works.
 
 🔗 [LinkedIn](https://linkedin.com/in/scotti-frank)
+
+####
+
+#### How these repositories are developed
+
+These repositories were initially developed in an isolated local environment for security reasons. Each public repository starts with a sanitized snapshot; it does not contain the original private commit history. Future development is done incrementally in these repositories - with public CI, signed commits, and release tags. All secrets and environment-specific data were removed before publication.
+
+**Evidence over claims:** what counts is what actually runs - public CI, tests, releases, and documented limits.
