@@ -1,0 +1,30 @@
+# Test evidence
+
+Every automated run below was executed locally with a fixed command; the result
+is reproducible and bound to a commit. Per repository, the exact command, the
+commit SHA, the run timestamp and the **SHA-256 of the raw log** are stored in
+`docs/TEST-EVIDENCE.md` inside that repository.
+
+## Public repositories (measured locally)
+
+| Repository | Check | Command | Result |
+|---|---|---|---|
+| [teaming](https://github.com/scopesfrank/teaming) | unit/integration | `node --test` | **61 passed**, 0 failed |
+| [local-rag-rbac](https://github.com/scopesfrank/local-rag-rbac) | pipeline | `pytest` via `run_tests.py` | **22 passed** |
+| [hermes-governance-framework](https://github.com/scopesfrank/hermes-governance-framework) | release gates | `python compliance/gates.py` | **3 gates PASS**, 0 block |
+| [devsecops-showcase](https://github.com/scopesfrank/devsecops-showcase) | CI security | GitHub Actions: Semgrep, Trivy, Checkov, gitleaks | **merge-blocking gates** |
+
+## Additional suites
+
+Further automated test suites (total green measured locally: **341**) exist in
+**non-public projects** and are documented with the same method - raw log +
+SHA-256 + commit SHA. They are not listed here because the code is not public.
+
+## Method / integrity
+
+- **Reproducibility**: the exact command and the commit SHA are recorded.
+- **Integrity**: the SHA-256 of the raw output log is recorded.
+- **Traceability**: run timestamp + commit timestamp.
+- No local paths, secrets or personal data are published (paths are sanitized).
+
+Tool: `tools/test-evidence/gen_evidence.py` (local, read-only test runs).
