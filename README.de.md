@@ -7,6 +7,8 @@
 sichere, governance-konforme KI-Systeme - und ich zeige die Belege, dass sie
 tatsächlich laufen, nicht nur Beschreibungen dessen, was sie tun sollten.
 
+**Neu bei RAG-Sicherheit?** → [Wie stelle ich sicher, dass ein lokaler KI-Assistent nur Textstellen abruft, die der jeweilige Nutzer lesen darf?](https://github.com/scopesfrank/local-rag-rbac)
+
 **Stack:** Python, PHP, JavaScript, C/C++, SQL/MySQL, Linux & Windows Server,
 Git, Docker, n8n
 
@@ -16,10 +18,9 @@ Git, Docker, n8n
 - Transparenzpflichten nach EU AI Act (Art. 50) als versionierte Policy-as-Code
 
 #### Belegte Ergebnisse
-- **567 automatisierte Tests** (lokal gemessen; 142 davon in den öffentlichen
-  Repos oben, der Rest in nicht-öffentlichen Projekten) - jeder Lauf mit
-  reproduzierbarer Evidenz dokumentiert (Befehl, Commit-SHA, Roh-Log-SHA-256):
-  [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
+- **142 automatisierte Tests in den öffentlichen Repos unten**, jeder mit
+  reproduzierbarer Evidenz (Befehl, Commit-SHA, Roh-Log-SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
+- 567 Tests insgesamt, lokal gemessen (der Rest in nicht-öffentlichen Projekten)
 - Eine absichtlich verwundbare App, deren CI-Sicherheits-Gates den **Merge blockieren**
 
 #### Ausgewählte Projekte

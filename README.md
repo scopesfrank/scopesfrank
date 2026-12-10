@@ -7,6 +7,8 @@
 secure, governance-compliant AI systems - and I show the evidence that they
 actually run, not just descriptions of what they should do.
 
+**New to RAG security?** → [How do I make sure a local AI assistant only retrieves passages the respective user is allowed to read?](https://github.com/scopesfrank/local-rag-rbac)
+
 **Stack:** Python, PHP, JavaScript, C/C++, SQL/MySQL, Linux & Windows Server,
 Git, Docker, n8n
 
@@ -16,9 +18,9 @@ Git, Docker, n8n
 - Transparency obligations under the EU AI Act (Art. 50) as versioned policy-as-code
 
 #### Measured results
-- **567 automated tests** (measured locally; 142 in the public repos above, the
-  rest in non-public projects) - every run documented with reproducible evidence
-  (command, commit SHA, raw-log SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
+- **142 automated tests in the public repos below**, each documented with
+  reproducible evidence (command, commit SHA, raw-log SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
+- 567 tests in total, measured locally (the rest in non-public projects)
 - An intentionally vulnerable app whose CI security gates **block the merge** on purpose
 
 #### Featured projects
