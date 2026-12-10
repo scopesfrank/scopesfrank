@@ -16,9 +16,10 @@ commit SHA, the run timestamp and the **SHA-256 of the raw log** are stored in
 
 ## Additional suites
 
-Further automated test suites (total green measured locally: **341**) exist in
-**non-public projects** and are documented with the same method - raw log +
-SHA-256 + commit SHA. They are not listed here because the code is not public.
+Further automated test suites (**425** green measured locally; 86 in the public
+repositories above, **511** in total) exist in **non-public projects** and are
+documented with the same method - raw log + SHA-256 + commit SHA. They are not
+listed here because the code is not public.
 
 ## Method / integrity
 

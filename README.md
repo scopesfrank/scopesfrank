@@ -16,9 +16,9 @@ Git, Docker, n8n
 - Transparency obligations under the EU AI Act (Art. 50) as versioned policy-as-code
 
 #### Measured results
-- **341 automated tests** (measured locally, incl. non-public projects) - every
-  run documented with reproducible evidence (command, commit SHA, raw-log
-  SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
+- **511 automated tests** (measured locally; 86 in the public repos above, the
+  rest in non-public projects) - every run documented with reproducible evidence
+  (command, commit SHA, raw-log SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
 - An intentionally vulnerable app whose CI security gates **block the merge** on purpose
 
 #### Featured projects
