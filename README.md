@@ -1,10 +1,21 @@
-### Frank Scotti - IT-Systemadministrator · Full-Stack Developer
+### Frank Scotti - IT-Systemarchitekt & Full-Stack Developer
+**Trustworthy AI / AI Security** - Herford, Germany
 
-I build **secure, governance-compliant AI systems** - and I show the evidence that they
+15+ years in IT infrastructure and full-stack development, now focused on
+secure, governance-compliant AI systems - and I show the evidence that they
 actually run, not just descriptions of what they should do.
 
-Focus: **Trustworthy AI / AI Security** - access control for retrieval, fail-closed gates in
-front of autonomous actions, and transparency under the EU AI Act.
+**Stack:** Python, PHP, JavaScript, C/C++, SQL/MySQL, Linux & Windows Server,
+Git, Docker, n8n
+
+#### What I focus on
+- Chunk-level access control for retrieval (RBAC on a local RAG)
+- Fail-closed gates in front of autonomous agent actions
+- Transparency obligations under the EU AI Act (Art. 50) as versioned policy-as-code
+
+#### Measured results
+- **700+ automated tests** across all repositories
+- An intentionally vulnerable app whose CI security gates **block the merge** on purpose
 
 #### Featured projects
 
@@ -14,7 +25,9 @@ front of autonomous actions, and transparency under the EU AI Act.
 | [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Reference architecture for **governance gates around autonomous multi-agent workflows** - a fail-closed release-gate FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) with a runnable, self-checking demo. |
 | [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | An **intentionally vulnerable** app with a complete CI security pipeline (Semgrep, Trivy, Checkov, gitleaks) whose gates block the merge - deliberately red, on purpose. |
 
-Each repo states its own limits honestly: what is *not* yet solved is documented next to what
-works.
+#### Certifications
+Certified AI Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (all 4 certificates)
 
-🔗 [LinkedIn](https://linkedin.com/in/scotti-frank) · Herford, Germany
+Each repo states its own limits honestly: what is *not* yet solved is documented next to what works.
+
+🔗 [LinkedIn](https://linkedin.com/in/scotti-frank)
