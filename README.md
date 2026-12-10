@@ -29,6 +29,7 @@ Git, Docker, n8n
 | [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Reference architecture for **governance gates around autonomous multi-agent workflows** - a fail-closed release-gate FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) with a runnable, self-checking demo. |
 | [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | An **intentionally vulnerable** app with a complete CI security pipeline (Semgrep, Trivy, Checkov, gitleaks) whose gates block the merge - deliberately red, on purpose. |
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Prioritises AI use cases by **value × feasibility × EU AI Act risk**, with a 3-year ROI/TCO calculator and sensitivity analysis - a `prohibited` use case is a hard stop, however good the business case. |
+| [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-code** for a local RAG: quality thresholds, an eval CI gate, an incident process and EU AI Act duties (Art. 11/12/14/72/73) are *enforced* by code and pipelines, not just documented. |
 
 #### Certifications
 Certified AI Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (all 4 certificates)
