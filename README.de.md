@@ -1,0 +1,35 @@
+🌐 [English](README.md) · [Deutsch](README.de.md)
+
+### Frank Scotti - IT-Systemarchitekt & Full-Stack Developer
+**Trustworthy AI / AI Security** - Herford, Deutschland
+
+Über 15 Jahre IT-Infrastruktur und Full-Stack-Entwicklung, heute fokussiert auf
+sichere, governance-konforme KI-Systeme - und ich zeige die Belege, dass sie
+tatsächlich laufen, nicht nur Beschreibungen dessen, was sie tun sollten.
+
+**Stack:** Python, PHP, JavaScript, C/C++, SQL/MySQL, Linux & Windows Server,
+Git, Docker, n8n
+
+#### Worauf ich fokussiere
+- Zugriffskontrolle auf Chunk-Ebene für Retrieval (RBAC in einem lokalen RAG)
+- Fail-closed-Gates vor autonomen Agenten-Aktionen
+- Transparenzpflichten nach EU AI Act (Art. 50) als versionierte Policy-as-Code
+
+#### Belegte Ergebnisse
+- **700+ automatisierte Tests** über alle Repositories hinweg
+- Eine absichtlich verwundbare App, deren CI-Sicherheits-Gates den **Merge blockieren**
+
+#### Ausgewählte Projekte
+
+| Projekt | Worum es geht |
+|---|---|
+| [**local-rag-rbac**](https://github.com/scopesfrank/local-rag-rbac) | Lokales RAG mit **Chunk-Level-RBAC**, einem Fail-Closed-Halluzinations-Gate und einer gemessenen Testsuite (Injection, Flooding, IAM). Läuft vollständig on-prem - keine Cloud. |
+| [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Referenzarchitektur für **Governance-Gates um autonome Multi-Agenten-Workflows** - eine fail-closed Release-Gate-FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) mit lauffähiger, selbstprüfender Demo. |
+| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **absichtlich verwundbare** App mit vollständiger CI-Sicherheitspipeline (Semgrep, Trivy, Checkov, gitleaks), deren Gates den Merge blockieren - bewusst rot, mit Absicht. |
+
+#### Zertifizierungen
+Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (alle 4 Zertifikate)
+
+Jedes Repo benennt seine eigenen Grenzen ehrlich: was noch *nicht* gelöst ist, steht neben dem, was funktioniert.
+
+🔗 [LinkedIn](https://linkedin.com/in/scotti-frank)
