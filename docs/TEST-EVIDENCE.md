@@ -13,11 +13,13 @@ commit SHA, the run timestamp and the **SHA-256 of the raw log** are stored in
 | [local-rag-rbac](https://github.com/scopesfrank/local-rag-rbac) | pipeline | `pytest` via `run_tests.py` | **22 passed** |
 | [hermes-governance-framework](https://github.com/scopesfrank/hermes-governance-framework) | release gates | `python compliance/gates.py` | **3 gates PASS**, 0 block |
 | [devsecops-showcase](https://github.com/scopesfrank/devsecops-showcase) | CI security | GitHub Actions: Semgrep, Trivy, Checkov, gitleaks | **merge-blocking gates** |
+| [ai-use-case-prioritizer](https://github.com/scopesfrank/ai-use-case-prioritizer) | unit tests | `python -m pytest` | **15 passed** |
+| [ai-ops-governance](https://github.com/scopesfrank/ai-ops-governance) | unit/integration | `python -m pytest` | **41 passed** |
 
 ## Additional suites
 
-Further automated test suites (**425** green measured locally; 86 in the public
-repositories above, **511** in total) exist in **non-public projects** and are
+Further automated test suites (**425** green measured locally; 142 in the public
+repositories above, **567** in total) exist in **non-public projects** and are
 documented with the same method - raw log + SHA-256 + commit SHA. They are not
 listed here because the code is not public.
 
