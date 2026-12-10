@@ -1,0 +1,22 @@
+# Secrets & local data (Pflicht-Patterns)
+.env
+*.key
+*.pem
+*.sqlite
+*.db
+__pycache__/
+.pytest_cache/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+
+# Build / coverage output
+dist/
+build/
+coverage/
+
+# Local scratch
+*.tmp
+*.log
