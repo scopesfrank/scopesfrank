@@ -1,7 +1,7 @@
 🌐 [English](README.md) · [Deutsch](README.de.md)
 
 ### Frank Scotti - IT-Systemarchitekt & Full-Stack Developer
-**Trustworthy AI / AI Security** - Herford, Deutschland
+**Trustworthy AI / AI Security**
 
 Über 15 Jahre IT-Infrastruktur und Full-Stack-Entwicklung, heute fokussiert auf
 sichere, governance-konforme KI-Systeme - und ich zeige die Belege, dass sie
