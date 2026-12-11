@@ -33,7 +33,7 @@ Git, Docker, n8n
 |---|---|
 | [**local-rag-rbac**](https://github.com/scopesfrank/local-rag-rbac) | Lokales RAG mit **Chunk-Level-RBAC**, einem Fail-Closed-Halluzinations-Gate und einer gemessenen Testsuite (Injection, Flooding, IAM). Läuft vollständig on-prem - keine Cloud. |
 | [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Referenzarchitektur für **Governance-Gates um autonome Multi-Agenten-Workflows** - eine fail-closed Release-Gate-FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) mit lauffähiger, selbstprüfender Demo. |
-| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **absichtlich verwundbare** App mit vollständiger CI-Sicherheitspipeline (Semgrep, Trivy, Checkov, gitleaks), deren Gates den Merge blockieren - bewusst rot, mit Absicht. |
+| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **absichtlich verwundbare** App mit vollständiger CI-Sicherheitspipeline (Semgrep, Trivy, Checkov, gitleaks), deren SAST-Gate weiterhin jedes **neue** Finding blockt; die drei Demo-Schwachstellen sind dokumentierte Ausnahmen, daher bleibt die CI grün. |
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Priorisiert KI-Use-Cases nach **Wert × Machbarkeit × EU-AI-Act-Risiko**, mit 3-Jahres-ROI-/TCO-Rechner und Sensitivitätsanalyse - ein verbotener (`prohibited`) Use Case ist ein Hard Stop, egal wie gut der Business Case ist. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** für ein lokales RAG: Qualitätsschwellen, Eval-CI-Gate, Incident-Prozess und EU-AI-Act-Pflichten (Art. 11/12/14/72/73) werden per Code und Pipeline **durchgesetzt**, nicht nur dokumentiert. |
 | [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Produktiv-Case-Study & ADR für **Long-Context-KI-Agenten**: Prompt Caching, empirisches Model Routing und gemessene FinOps-Telemetrie. |
@@ -43,7 +43,7 @@ Git, Docker, n8n
 
 ![AI-FinOps-Telemetrie](./assets/ai-finops-kpis.png)
 
-Gemessene Produktions-Telemetrie aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Durchsatz bei nahezu stabilen Kosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** produktiv evaluiert. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
+Gemessene Produktions-Telemetrie aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Durchsatz bei nahezu stabilen Kosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** evaluiert. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### Zertifizierungen
 Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (alle 4 Zertifikate)
@@ -54,6 +54,6 @@ Jedes Repo benennt seine eigenen Grenzen ehrlich: was noch *nicht* gelöst ist, 
 
 #### Wie diese Repositories entwickelt werden
 
-Diese Repositories wurden aus Sicherheitsgründen zunächst in einer isolierten lokalen Umgebung entwickelt. Jedes öffentliche Repository startet mit einem bereinigten Snapshot; es enthält nicht die ursprüngliche private Commit-Historie. Die Weiterentwicklung erfolgt inkrementell in diesen Repositories - mit öffentlicher CI, signierten Commits und Release-Tags. Alle Secrets und umgebungsspezifischen Daten wurden vor der Veröffentlichung entfernt.
+Diese Repositories wurden aus Sicherheitsgründen zunächst in einer isolierten lokalen Umgebung entwickelt. Jedes öffentliche Repository startet mit einem bereinigten Snapshot; es enthält nicht die ursprüngliche private Commit-Historie. Die Weiterentwicklung erfolgt inkrementell in diesen Repositories - mit öffentlicher CI, und Release-Tags. Alle Secrets und umgebungsspezifischen Daten wurden vor der Veröffentlichung entfernt.
 
 **Belege statt Behauptungen:** Entscheidend ist, was tatsächlich läuft - öffentliche CI, Tests, Releases und dokumentierte Grenzen.
