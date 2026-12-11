@@ -43,7 +43,7 @@ Git, Docker, n8n
 
 ![AI FinOps telemetry](./assets/ai-finops-kpis.png)
 
-Measured production telemetry (**30-day window ending 2026-12-11**, provider usage dashboard) from a long-context autonomous agent workflow (~138K tokens/request): **+49.4% throughput at near-flat spend**, a **95.6% prompt-cache hit rate** cutting blended cost to **$0.02 / 1M tokens**, and **22 models** evaluated. Method, raw telemetry and stated limits: [ADR & case study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
+Measured production telemetry (**30-day window ending 2026-12-10**, provider usage dashboard) from a long-context autonomous agent workflow (~138K tokens/request): **+49.4% throughput at near-flat spend**, a **95.6% prompt-cache hit rate** cutting blended cost to **$0.02 / 1M tokens**, and **22 models** evaluated. Method, raw telemetry and stated limits: [ADR & case study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### More projects
 
