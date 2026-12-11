@@ -19,7 +19,7 @@ Git, Docker, n8n
 
 #### Measured results
 
-[![local-rag-rbac CI](https://github.com/scopesfrank/local-rag-rbac/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/local-rag-rbac/actions/workflows/ci.yml) [![hermes-governance-framework CI](https://github.com/scopesfrank/hermes-governance-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/hermes-governance-framework/actions/workflows/ci.yml) [![devsecops-showcase CI](https://github.com/scopesfrank/devsecops-showcase/actions/workflows/security-scan.yml/badge.svg)](https://github.com/scopesfrank/devsecops-showcase/actions/workflows/security-scan.yml) [![ai-use-case-prioritizer CI](https://github.com/scopesfrank/ai-use-case-prioritizer/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/ai-use-case-prioritizer/actions/workflows/ci.yml) [![ai-ops-governance CI](https://github.com/scopesfrank/ai-ops-governance/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/ai-ops-governance/actions/workflows/ci.yml) [![teaming CI](https://github.com/scopesfrank/teaming/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/teaming/actions/workflows/ci.yml) [![security-shorts CI](https://github.com/scopesfrank/security-shorts-production-pipeline/actions/workflows/docs-ci.yml/badge.svg)](https://github.com/scopesfrank/security-shorts-production-pipeline/actions/workflows/docs-ci.yml) [![ai-system-architecture CI](https://github.com/scopesfrank/ai-system-architecture/actions/workflows/docs-ci.yml/badge.svg)](https://github.com/scopesfrank/ai-system-architecture/actions/workflows/docs-ci.yml)
+[![local-rag-rbac CI](https://github.com/scopesfrank/local-rag-rbac/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/local-rag-rbac/actions/workflows/ci.yml) [![hermes-governance-framework CI](https://github.com/scopesfrank/hermes-governance-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/hermes-governance-framework/actions/workflows/ci.yml) [![devsecops-showcase CI](https://github.com/scopesfrank/devsecops-showcase/actions/workflows/security-scan.yml/badge.svg)](https://github.com/scopesfrank/devsecops-showcase/actions/workflows/security-scan.yml) [![ai-use-case-prioritizer CI](https://github.com/scopesfrank/ai-use-case-prioritizer/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/ai-use-case-prioritizer/actions/workflows/ci.yml) [![ai-ops-governance CI](https://github.com/scopesfrank/ai-ops-governance/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/ai-ops-governance/actions/workflows/ci.yml) [![security-shorts CI](https://github.com/scopesfrank/security-shorts-production-pipeline/actions/workflows/docs-ci.yml/badge.svg)](https://github.com/scopesfrank/security-shorts-production-pipeline/actions/workflows/docs-ci.yml) [![ai-system-architecture CI](https://github.com/scopesfrank/ai-system-architecture/actions/workflows/docs-ci.yml/badge.svg)](https://github.com/scopesfrank/ai-system-architecture/actions/workflows/docs-ci.yml)
 
 - **139 automated tests + 3 release gates across the public repos** - each with reproducible evidence
   (command, commit SHA, raw-log SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
@@ -45,6 +45,13 @@ Git, Docker, n8n
 
 Measured production telemetry from a long-context autonomous agent workflow (~138K tokens/request): **+49.4% throughput at near-flat spend**, a **95.6% prompt-cache hit rate** cutting blended cost to **$0.02 / 1M tokens**, and **22 models** evaluated. Method, raw telemetry and stated limits: [ADR & case study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
+#### More projects
+
+Side and learning projects - kept public, outside the AI-security focus:
+
+- [**teaming**](https://github.com/scopesfrank/teaming) - a small collaboration / team-coordination tool.
+- *(more to come: Arduino and C/C++ projects.)*
+
 #### Certifications
 Certified AI Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (all 4 certificates)
 
@@ -54,6 +61,6 @@ Each repo states its own limits honestly: what is *not* yet solved is documented
 
 #### How these repositories are developed
 
-These repositories were initially developed in an isolated local environment for security reasons. Each public repository starts with a sanitized snapshot; it does not contain the original private commit history. Future development is done incrementally in these repositories - with public CI, and release tags. All secrets and environment-specific data were removed before publication.
+These repositories were initially developed in an isolated local environment for security reasons. Each public repository starts with a sanitized snapshot; it does not contain the original private commit history. Future development is done incrementally in these repositories - with public CI and release tags. All secrets and environment-specific data were removed before publication.
 
 **Evidence over claims:** what counts is what actually runs - public CI, tests, releases, and documented limits.
