@@ -38,32 +38,11 @@ Git, Docker, n8n
 | [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | Technical case study of an **automated short-video production system** - two segments (2D comic / 3D-CGI), deterministic QA gates, a Chrome-CDP upload runner and a human release gate; EU-AI-Act disclosure. |
 | [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Production case study & ADR for **long-context autonomous agents**: prompt caching, empirical model routing and measured FinOps telemetry. |
 
-#### AI System Architecture & FinOps in Practice
+#### Also in production: AI operations & FinOps
 
-![AI FinOps Telemetry](./assets/ai-finops-kpis.png)
+![AI FinOps telemetry](./assets/ai-finops-kpis.png)
 
-Real-world 30-day telemetry from running a long-context autonomous agent workflow (~138K avg. tokens/request):
-
-- **Volume vs. Cost Decoupling:** Scaled token throughput by **+49.4%** (4.34B tokens / 31.4K requests) while keeping total spend nearly flat at **$76.79** (+3.1%).
-- **Deterministic Prompt Caching:** Maintained a **95.6% cache hit rate**, driving blended unit costs down by **31.0%** to **$0.02 / 1M tokens**.
-- **Empirical Model Selection:** Evaluated **22 models** in production; a cost-efficient model aligned with the agent harness outperformed a significantly more expensive frontier model in both reliability and problem-solving quality.
-
-*Context for the numbers:* the **$0.02 / 1M tokens** is a *blended* rate over cached and uncached tokens - 95.6% of prompt tokens hit the prefix cache (billed at a fraction of the input price) and the primary model is a cost-efficient one, not a frontier tier. The "frontier model" comparison rests on **observed reliability and problem-solving behaviour in the same harness**, not a public benchmark - method, raw telemetry and stated limits: [see the ADR](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
-
-→ *Full architectural breakdown & trade-offs: [AI System Architecture (AI Focus)](https://github.com/scopesfrank/ai-system-architecture)*
-
-<details>
-<summary>🇩🇪 Deutsche Version</summary>
-
-Reale 30-Tage-Telemetrie aus einem produktiven Long-Context-Agent-Workflow (~138K Tokens/Request im Schnitt):
-
-- **Entkopplung von Volumen & Kosten:** Durchsatz um **+49,4 %** gesteigert (4,34 Mrd. Tokens / 31,4K Requests) bei nahezu stabilen Gesamtkosten von **$76,79** (+3,1 %).
-- **Deterministisches Prompt Caching:** Stabile **95,6 % Cache Hit Rate**, wodurch die Blended-Stückkosten um **31,0 %** auf **$0,02 / 1M Tokens** gesunken sind.
-- **Empirische Modellauswahl:** **22 Modelle** im produktiven Einsatz evaluiert - ein günstiges, sauber auf den Agent-Harness abgestimmtes Modell übertraf ein deutlich teureres Frontier-Modell sowohl bei der Zuverlässigkeit als auch bei der Lösungsqualität.
-
-→ *Vollständige Architektur-Analyse & Trade-offs: [IT-Systemarchitektur-Repository](https://github.com/scopesfrank/ai-system-architecture)*
-
-</details>
+Measured production telemetry from a long-context autonomous agent workflow (~138K tokens/request): **+49.4% throughput at near-flat spend**, a **95.6% prompt-cache hit rate** cutting blended cost to **$0.02 / 1M tokens**, and **22 models** evaluated in production. Method, raw telemetry and stated limits: [ADR & case study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### Certifications
 Certified AI Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (all 4 certificates)

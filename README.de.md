@@ -38,19 +38,11 @@ Git, Docker, n8n
 | [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Produktiv-Case-Study & ADR für **Long-Context-KI-Agenten**: Prompt Caching, empirisches Model Routing und gemessene FinOps-Telemetrie. |
 | [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | Technische Fallstudie eines **automatisierten Kurzvideo-Produktionssystems** - zwei Sparten (2D-Comic / 3D-CGI), deterministische QA-Gates, ein Chrome-CDP-Upload-Runner und ein menschliches Freigabe-Gate; EU-AI-Act-Transparenz. |
 
-#### KI-Systemarchitektur & FinOps in der Praxis
+#### Auch produktiv: AI-Betrieb & FinOps
 
 ![AI-FinOps-Telemetrie](./assets/ai-finops-kpis.png)
 
-Reale 30-Tage-Telemetrie aus einem produktiven Long-Context-Agent-Workflow (~138K Tokens/Request im Schnitt):
-
-- **Entkopplung von Volumen & Kosten:** Durchsatz um **+49,4 %** gesteigert (4,34 Mrd. Tokens / 31,4K Requests) bei nahezu stabilen Gesamtkosten von **$76,79** (+3,1 %).
-- **Deterministisches Prompt Caching:** Stabile **95,6 % Cache Hit Rate**, wodurch die Blended-Stückkosten um **31,0 %** auf **$0,02 / 1M Tokens** gesunken sind.
-- **Empirische Modellauswahl:** **22 Modelle** im produktiven Einsatz evaluiert - ein günstiges, sauber auf den Agent-Harness abgestimmtes Modell übertraf ein deutlich teureres Frontier-Modell sowohl bei der Zuverlässigkeit als auch bei der Lösungsqualität.
-
-*Kontext zu den Zahlen:* Die **$0,02 / 1M Tokens** sind ein *Blended*-Wert über gecachte und ungecachte Tokens - 95,6 % der Prompt-Tokens trafen den Prefix-Cache (zu einem Bruchteil des Input-Preises) und das Hauptmodell ist ein kosteneffizientes, kein Frontier-Modell. Der „Frontier-Modell"-Vergleich beruht auf **beobachteter Zuverlässigkeit und Problemlöseverhalten im selben Harness**, nicht auf einem öffentlichen Benchmark - Methodik, Roh-Telemetrie und benannte Grenzen: [siehe ADR](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
-
-→ *Vollständige Architektur-Analyse & Trade-offs: [KI-Systemarchitektur (AI-Fokus)](https://github.com/scopesfrank/ai-system-architecture)*
+Gemessene Produktions-Telemetrie aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Durchsatz bei nahezu stabilen Kosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** produktiv evaluiert. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### Zertifizierungen
 Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (alle 4 Zertifikate)
