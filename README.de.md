@@ -36,6 +36,7 @@ Git, Docker, n8n
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Priorisiert KI-Use-Cases nach **Wert × Machbarkeit × EU-AI-Act-Risiko**, mit 3-Jahres-ROI-/TCO-Rechner und Sensitivitätsanalyse - ein verbotener (`prohibited`) Use Case ist ein Hard Stop, egal wie gut der Business Case ist. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** für ein lokales RAG: Qualitätsschwellen, Eval-CI-Gate, Incident-Prozess und EU-AI-Act-Pflichten (Art. 11/12/14/72/73) werden per Code und Pipeline **durchgesetzt**, nicht nur dokumentiert. |
 | [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Produktiv-Case-Study & ADR für **Long-Context-KI-Agenten**: Prompt Caching, empirisches Model Routing und gemessene FinOps-Telemetrie. |
+| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | Technische Fallstudie eines **automatisierten Kurzvideo-Produktionssystems** — zwei Sparten (2D-Comic / 3D-CGI), deterministische QA-Gates, ein Chrome-CDP-Upload-Runner und ein menschliches Freigabe-Gate; EU-AI-Act-Transparenz. |
 
 #### KI-Systemarchitektur & FinOps in der Praxis
 
