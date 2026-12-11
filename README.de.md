@@ -1,12 +1,12 @@
 🌐 [English](README.md) · [Deutsch](README.de.md)
 
-### Frank Scotti - IT-Systemarchitekt & Full-Stack Developer
-**Trustworthy AI / AI Security**
+### Frank Scotti | AI-Systemarchitekt
+**AI-Security · Agenten-Governance · Local RAG · AI-FinOps**
 
 **Neu bei RAG-Sicherheit?** → [Wie stelle ich sicher, dass ein lokaler KI-Assistent nur Textstellen abruft, die der jeweilige Nutzer lesen darf?](https://github.com/scopesfrank/local-rag-rbac)
 
-Über 15 Jahre IT-Infrastruktur und Full-Stack-Entwicklung, heute fokussiert auf
-sichere, governance-konforme KI-Systeme - und ich zeige die Belege, dass sie
+Über 15 Jahre IT-Infrastruktur und Full-Stack-Entwicklung - das Fundament für
+sichere, governance-konforme KI-Systeme. Ich zeige die Belege, dass sie
 tatsächlich laufen, nicht nur Beschreibungen dessen, was sie tun sollten.
 
 **Stack:** Python, PHP, JavaScript, C/C++, SQL/MySQL, Linux & Windows Server,
@@ -23,7 +23,7 @@ Git, Docker, n8n
 
 - **139 automatisierte Tests + 3 Release-Gates in den öffentlichen Repos** - jeder mit reproduzierbarer
   Evidenz (Befehl, Commit-SHA, Roh-Log-SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
-- Eine absichtlich verwundbare App, deren CI-Sicherheits-Gates den **Merge blockieren**
+- Eine bewusst verwundbare Anwendung mit dokumentierten Ausnahmen und **Merge-blockierenden Sicherheits-Gates für neue Findings**
 
 #### Ausgewählte Projekte
 
@@ -31,19 +31,24 @@ Git, Docker, n8n
 
 | Projekt | Worum es geht |
 |---|---|
-| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Produktiv-Fallstudie (live):** technisches **automatisiertes Kurzvideo-Produktionssystem** - zwei Sparten (2D-Comic / 3D-CGI), deterministische QA-Gates, ein YouTube-Data-API-v3-Upload-Runner und ein menschliches Freigabe-Gate; EU-AI-Act-Transparenz. |
 | [**local-rag-rbac**](https://github.com/scopesfrank/local-rag-rbac) | Lokales RAG mit **Chunk-Level-RBAC**, einem Fail-Closed-Halluzinations-Gate und einer gemessenen Testsuite (Injection, Flooding, IAM). Läuft vollständig on-prem - keine Cloud. |
+| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Produktiv-Fallstudie (live):** technisches **automatisiertes Kurzvideo-Produktionssystem** - zwei Sparten (2D-Comic / 3D-CGI), deterministische QA-Gates, ein YouTube-Data-API-v3-Upload-Runner und ein menschliches Freigabe-Gate; EU-AI-Act-Transparenz. |
+| [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Produktiv-Case-Study & ADR für **Long-Context-KI-Agenten**: Prompt Caching, empirisches Model Routing und gemessene FinOps-Telemetrie. |
+
+#### Weitere Fallstudien
+
+| Projekt | Worum es geht |
+|---|---|
 | [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Referenzarchitektur für **Governance-Gates um autonome Multi-Agenten-Workflows** - eine fail-closed Release-Gate-FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) mit lauffähiger, selbstprüfender Demo. |
-| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **absichtlich verwundbare** App mit vollständiger CI-Sicherheitspipeline (Semgrep, Trivy, Checkov, gitleaks), deren SAST-Gate weiterhin jedes **neue** Finding blockt; die drei Demo-Schwachstellen sind dokumentierte Ausnahmen, daher bleibt die CI grün. |
+| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **bewusst verwundbare Anwendung mit dokumentierten Ausnahmen und Merge-blockierenden Sicherheits-Gates für neue Findings**; die Pipeline (Semgrep, Trivy, Checkov, gitleaks) greift weiterhin bei jedem neuen Finding. |
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Priorisiert KI-Use-Cases nach **Wert × Machbarkeit × EU-AI-Act-Risiko**, mit 3-Jahres-ROI-/TCO-Rechner und Sensitivitätsanalyse - ein verbotener (`prohibited`) Use Case ist ein Hard Stop, egal wie gut der Business Case ist. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** für ein lokales RAG: Qualitätsschwellen, Eval-CI-Gate, Incident-Prozess und EU-AI-Act-Pflichten (Art. 11/12/14/72/73) werden per Code und Pipeline **durchgesetzt**, nicht nur dokumentiert. |
-| [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Produktiv-Case-Study & ADR für **Long-Context-KI-Agenten**: Prompt Caching, empirisches Model Routing und gemessene FinOps-Telemetrie. |
 
 #### Auch produktiv: AI-Betrieb & FinOps
 
 ![AI-FinOps-Telemetrie](./assets/ai-finops-kpis.png)
 
-Gemessene Produktions-Telemetrie (**30-Tage-Fenster bis 10.12.2026**, Anbieter-Nutzungs-Dashboard) aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Durchsatz bei nahezu stabilen Kosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** evaluiert. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
+Gemessene Produktions-Telemetrie (**30-Tage-Fenster bis 10.12.2026**, Anbieter-Nutzungs-Dashboard) aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Tokenvolumen bei +3,1 % Gesamtkosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** über produktive und experimentelle Workloads hinweg. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### Weitere Projekte
 

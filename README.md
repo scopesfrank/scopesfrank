@@ -1,13 +1,13 @@
 🌐 [English](README.md) · [Deutsch](README.de.md)
 
-### Frank Scotti - IT Systems Architect & Full-Stack Developer
-**Trustworthy AI / AI Security**
+### Frank Scotti | AI Systems Architect
+**AI Security · Agent Governance · Local RAG · AI FinOps**
 
 **New to RAG security?** → [How do I make sure a local AI assistant only retrieves passages the respective user is allowed to read?](https://github.com/scopesfrank/local-rag-rbac)
 
-15+ years in IT infrastructure and full-stack development, now focused on
-secure, governance-compliant AI systems - and I show the evidence that they
-actually run, not just descriptions of what they should do.
+15+ years in IT infrastructure and full-stack development - the foundation for
+secure, governance-compliant AI systems. I show the evidence that they actually
+run, not just descriptions of what they should do.
 
 **Stack:** Python, PHP, JavaScript, C/C++, SQL/MySQL, Linux & Windows Server,
 Git, Docker, n8n
@@ -23,7 +23,7 @@ Git, Docker, n8n
 
 - **139 automated tests + 3 release gates across the public repos** - each with reproducible evidence
   (command, commit SHA, raw-log SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
-- An intentionally vulnerable app whose CI security gates **block the merge** on purpose
+- A deliberately vulnerable application with documented exceptions and **merge-blocking security gates for new findings**
 
 #### Featured projects
 
@@ -31,19 +31,24 @@ Git, Docker, n8n
 
 | Project | What it is |
 |---|---|
-| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Production case study (live):** an **automated short-video production system** - two segments (2D comic / 3D-CGI), deterministic QA gates, a YouTube Data API v3 upload runner and a human release gate; EU-AI-Act disclosure. |
 | [**local-rag-rbac**](https://github.com/scopesfrank/local-rag-rbac) | Local RAG with **chunk-level RBAC**, a fail-closed hallucination gate and a measured test suite (injection, flooding, IAM). Runs fully on-prem - no cloud. |
+| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Production case study (live):** an **automated short-video production system** - two segments (2D comic / 3D-CGI), deterministic QA gates, a YouTube Data API v3 upload runner and a human release gate; EU-AI-Act disclosure. |
+| [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Production case study & ADR for **long-context autonomous agents**: prompt caching, empirical model routing and measured FinOps telemetry. |
+
+#### Further case studies
+
+| Project | What it is |
+|---|---|
 | [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Reference architecture for **governance gates around autonomous multi-agent workflows** - a fail-closed release-gate FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) with a runnable, self-checking demo. |
-| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | An **intentionally vulnerable** app with a complete CI security pipeline (Semgrep, Trivy, Checkov, gitleaks) whose SAST gate still blocks any **new** finding; the three demo vulnerabilities are documented suppressions, so CI stays green. |
+| [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | A **deliberately vulnerable application with documented exceptions and merge-blocking security gates for new findings**; the pipeline (Semgrep, Trivy, Checkov, gitleaks) still bites on any new finding. |
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Prioritises AI use cases by **value × feasibility × EU AI Act risk**, with a 3-year ROI/TCO calculator and sensitivity analysis - a `prohibited` use case is a hard stop, however good the business case. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** for a local RAG: quality thresholds, an eval CI gate, an incident process and EU AI Act duties (Art. 11/12/14/72/73) are *enforced* by code and pipelines, not just documented. |
-| [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Production case study & ADR for **long-context autonomous agents**: prompt caching, empirical model routing and measured FinOps telemetry. |
 
 #### Also in production: AI operations & FinOps
 
 ![AI FinOps telemetry](./assets/ai-finops-kpis.png)
 
-Measured production telemetry (**30-day window ending 2026-12-10**, provider usage dashboard) from a long-context autonomous agent workflow (~138K tokens/request): **+49.4% throughput at near-flat spend**, a **95.6% prompt-cache hit rate** cutting blended cost to **$0.02 / 1M tokens**, and **22 models** evaluated. Method, raw telemetry and stated limits: [ADR & case study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
+Measured production telemetry (**30-day window ending 2026-12-10**, provider usage dashboard) from a long-context autonomous agent workflow (~138K tokens/request): **+49.4% token volume at +3.1% total spend**, a **95.6% prompt-cache hit rate** cutting blended cost to **$0.02 / 1M tokens**, and **22 models** used across production and experimental workloads. Method, raw telemetry and stated limits: [ADR & case study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### More projects
 
