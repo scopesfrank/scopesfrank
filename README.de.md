@@ -31,7 +31,7 @@ Git, Docker, n8n
 
 | Projekt | Worum es geht |
 |---|---|
-| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Produktiv-Fallstudie (live):** technisches **automatisiertes Kurzvideo-Produktionssystem** - zwei Sparten (2D-Comic / 3D-CGI), deterministische QA-Gates, ein Chrome-CDP-Upload-Runner und ein menschliches Freigabe-Gate; EU-AI-Act-Transparenz. |
+| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Produktiv-Fallstudie (live):** technisches **automatisiertes Kurzvideo-Produktionssystem** - zwei Sparten (2D-Comic / 3D-CGI), deterministische QA-Gates, ein YouTube-Data-API-v3-Upload-Runner und ein menschliches Freigabe-Gate; EU-AI-Act-Transparenz. |
 | [**local-rag-rbac**](https://github.com/scopesfrank/local-rag-rbac) | Lokales RAG mit **Chunk-Level-RBAC**, einem Fail-Closed-Halluzinations-Gate und einer gemessenen Testsuite (Injection, Flooding, IAM). Läuft vollständig on-prem - keine Cloud. |
 | [**hermes-governance-framework**](https://github.com/scopesfrank/hermes-governance-framework) | Referenzarchitektur für **Governance-Gates um autonome Multi-Agenten-Workflows** - eine fail-closed Release-Gate-FSM (`BASELINE`/`OPEN`/`CLOSED`/`ERROR`) mit lauffähiger, selbstprüfender Demo. |
 | [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **absichtlich verwundbare** App mit vollständiger CI-Sicherheitspipeline (Semgrep, Trivy, Checkov, gitleaks), deren SAST-Gate weiterhin jedes **neue** Finding blockt; die drei Demo-Schwachstellen sind dokumentierte Ausnahmen, daher bleibt die CI grün. |
