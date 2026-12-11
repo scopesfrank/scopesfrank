@@ -43,7 +43,7 @@ Git, Docker, n8n
 
 ![AI-FinOps-Telemetrie](./assets/ai-finops-kpis.png)
 
-Gemessene Produktions-Telemetrie (**30-Tage-Fenster bis 11.12.2026**, Anbieter-Nutzungs-Dashboard) aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Durchsatz bei nahezu stabilen Kosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** evaluiert. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
+Gemessene Produktions-Telemetrie (**30-Tage-Fenster bis 10.12.2026**, Anbieter-Nutzungs-Dashboard) aus einem Long-Context-Agent-Workflow (~138K Tokens/Request): **+49,4 % Durchsatz bei nahezu stabilen Kosten**, **95,6 % Prompt-Cache-Trefferquote** (Blended-Kosten auf **$0,02 / 1M Tokens**) und **22 Modelle** evaluiert. Methodik, Roh-Telemetrie und benannte Grenzen: [ADR & Case Study](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
 
 #### Weitere Projekte
 
