@@ -37,8 +37,8 @@ Git, Docker, n8n
 | [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | An **intentionally vulnerable** app with a complete CI security pipeline (Semgrep, Trivy, Checkov, gitleaks) whose gates block the merge - deliberately red, on purpose. |
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Prioritises AI use cases by **value × feasibility × EU AI Act risk**, with a 3-year ROI/TCO calculator and sensitivity analysis - a `prohibited` use case is a hard stop, however good the business case. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** for a local RAG: quality thresholds, an eval CI gate, an incident process and EU AI Act duties (Art. 11/12/14/72/73) are *enforced* by code and pipelines, not just documented. |
-| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Production case study (live):** an **automated short-video production system** - two segments (2D comic / 3D-CGI), deterministic QA gates, a Chrome-CDP upload runner and a human release gate; EU-AI-Act disclosure. |
 | [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Production case study & ADR for **long-context autonomous agents**: prompt caching, empirical model routing and measured FinOps telemetry. |
+| [**security-shorts-production-pipeline**](https://github.com/scopesfrank/security-shorts-production-pipeline) | **Production case study (live):** an **automated short-video production system** - two segments (2D comic / 3D-CGI), deterministic QA gates, a Chrome-CDP upload runner and a human release gate; EU-AI-Act disclosure. |
 
 #### Also in production: AI operations & FinOps
 
