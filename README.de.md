@@ -3,6 +3,8 @@
 ### Frank Scotti - IT-Systemarchitekt & Full-Stack Developer
 **Trustworthy AI / AI Security**
 
+[![local-rag-rbac CI](https://github.com/scopesfrank/local-rag-rbac/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/local-rag-rbac/actions/workflows/ci.yml) [![hermes-governance-framework CI](https://github.com/scopesfrank/hermes-governance-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/hermes-governance-framework/actions/workflows/ci.yml) [![devsecops-showcase CI](https://github.com/scopesfrank/devsecops-showcase/actions/workflows/security-scan.yml/badge.svg)](https://github.com/scopesfrank/devsecops-showcase/actions/workflows/security-scan.yml) [![ai-use-case-prioritizer CI](https://github.com/scopesfrank/ai-use-case-prioritizer/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/ai-use-case-prioritizer/actions/workflows/ci.yml) [![ai-ops-governance CI](https://github.com/scopesfrank/ai-ops-governance/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/ai-ops-governance/actions/workflows/ci.yml) [![teaming CI](https://github.com/scopesfrank/teaming/actions/workflows/ci.yml/badge.svg)](https://github.com/scopesfrank/teaming/actions/workflows/ci.yml)
+
 Über 15 Jahre IT-Infrastruktur und Full-Stack-Entwicklung, heute fokussiert auf
 sichere, governance-konforme KI-Systeme - und ich zeige die Belege, dass sie
 tatsächlich laufen, nicht nur Beschreibungen dessen, was sie tun sollten.
@@ -18,8 +20,9 @@ Git, Docker, n8n
 - Transparenzpflichten nach EU AI Act (Art. 50) als versionierte Policy-as-Code
 
 #### Belegte Ergebnisse
-- **142 automatisierte Tests in den öffentlichen Repos unten**, jeder mit
+- **139 automatisierte Tests + 3 Release-Gates in den öffentlichen Repos** (78 Tests in den unten gelisteten Featured-Projekten, 61 weitere in [`teaming`](https://github.com/scopesfrank/teaming)), jeder mit
   reproduzierbarer Evidenz (Befehl, Commit-SHA, Roh-Log-SHA-256): [`docs/TEST-EVIDENCE.md`](docs/TEST-EVIDENCE.md)
+- Öffentliche CI in jedem Repo (Badges oben) - die Suiten laufen in GitHub Actions, nicht nur lokal
 - 567 Tests insgesamt, lokal gemessen (der Rest in nicht-öffentlichen Projekten)
 - Eine absichtlich verwundbare App, deren CI-Sicherheits-Gates den **Merge blockieren**
 
@@ -32,6 +35,7 @@ Git, Docker, n8n
 | [**devsecops-showcase**](https://github.com/scopesfrank/devsecops-showcase) | Eine **absichtlich verwundbare** App mit vollständiger CI-Sicherheitspipeline (Semgrep, Trivy, Checkov, gitleaks), deren Gates den Merge blockieren - bewusst rot, mit Absicht. |
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Priorisiert KI-Use-Cases nach **Wert × Machbarkeit × EU-AI-Act-Risiko**, mit 3-Jahres-ROI-/TCO-Rechner und Sensitivitätsanalyse - ein verbotener (`prohibited`) Use Case ist ein Hard Stop, egal wie gut der Business Case ist. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** für ein lokales RAG: Qualitätsschwellen, Eval-CI-Gate, Incident-Prozess und EU-AI-Act-Pflichten (Art. 11/12/14/72/73) werden per Code und Pipeline **durchgesetzt**, nicht nur dokumentiert. |
+| [**ai-system-architecture**](https://github.com/scopesfrank/ai-system-architecture) | Produktiv-Case-Study & ADR für **Long-Context-KI-Agenten**: Prompt Caching, empirisches Model Routing und gemessene FinOps-Telemetrie. |
 
 #### KI-Systemarchitektur & FinOps in der Praxis
 
@@ -43,7 +47,9 @@ Reale 30-Tage-Telemetrie aus einem produktiven Long-Context-Agent-Workflow (~138
 - **Deterministisches Prompt Caching:** Stabile **95,6 % Cache Hit Rate**, wodurch die Blended-Stückkosten um **31,0 %** auf **$0,02 / 1M Tokens** gesunken sind.
 - **Empirische Modellauswahl:** **22 Modelle** im produktiven Einsatz evaluiert - ein günstiges, sauber auf den Agent-Harness abgestimmtes Modell übertraf ein deutlich teureres Frontier-Modell sowohl bei der Zuverlässigkeit als auch bei der Lösungsqualität.
 
-→ *Vollständige Architektur-Analyse & Trade-offs: [IT-Systemarchitektur-Repository](https://github.com/scopesfrank/ai-system-architecture)*
+*Kontext zu den Zahlen:* Die **$0,02 / 1M Tokens** sind ein *Blended*-Wert über gecachte und ungecachte Tokens - 95,6 % der Prompt-Tokens trafen den Prefix-Cache (zu einem Bruchteil des Input-Preises) und das Hauptmodell ist ein kosteneffizientes, kein Frontier-Modell. Der „Frontier-Modell"-Vergleich beruht auf **beobachteter Zuverlässigkeit und Problemlöseverhalten im selben Harness**, nicht auf einem öffentlichen Benchmark - Methodik, Roh-Telemetrie und benannte Grenzen: [siehe ADR](https://github.com/scopesfrank/ai-system-architecture/blob/main/docs/adr-ai-finops.md).
+
+→ *Vollständige Architektur-Analyse & Trade-offs: [KI-Systemarchitektur (AI-Fokus)](https://github.com/scopesfrank/ai-system-architecture)*
 
 #### Zertifizierungen
 Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (alle 4 Zertifikate)
@@ -51,8 +57,6 @@ Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum &
 Jedes Repo benennt seine eigenen Grenzen ehrlich: was noch *nicht* gelöst ist, steht neben dem, was funktioniert.
 
 🔗 [LinkedIn](https://linkedin.com/in/scotti-frank)
-
-####
 
 #### Wie diese Repositories entwickelt werden
 
