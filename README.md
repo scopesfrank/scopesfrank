@@ -33,6 +33,31 @@ Git, Docker, n8n
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Prioritises AI use cases by **value × feasibility × EU AI Act risk**, with a 3-year ROI/TCO calculator and sensitivity analysis - a `prohibited` use case is a hard stop, however good the business case. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-code** for a local RAG: quality thresholds, an eval CI gate, an incident process and EU AI Act duties (Art. 11/12/14/72/73) are *enforced* by code and pipelines, not just documented. |
 
+#### AI System Architecture & FinOps in Practice
+
+![AI FinOps Telemetry](./assets/ai-finops-kpis.png)
+
+Real-world 30-day telemetry from running a long-context autonomous agent workflow (~138K avg. tokens/request):
+
+- **Volume vs. Cost Decoupling:** Scaled token throughput by **+49.4%** (4.34B tokens / 31.4K requests) while keeping total spend nearly flat at **$76.79** (+3.1%).
+- **Deterministic Prompt Caching:** Maintained a **95.6% cache hit rate**, driving blended unit costs down by **31.0%** to **$0.02 / 1M tokens**.
+- **Empirical Model Selection:** Evaluated **22 models** in production; a cost-efficient model aligned with the agent harness outperformed a significantly more expensive frontier model in both reliability and problem-solving quality.
+
+→ *Full architectural breakdown & trade-offs: [AI System Architecture Repository](https://github.com/scopesfrank/ai-system-architecture)*
+
+<details>
+<summary>🇩🇪 Deutsche Version</summary>
+
+Reale 30-Tage-Telemetrie aus einem produktiven Long-Context-Agent-Workflow (~138K Tokens/Request im Schnitt):
+
+- **Entkopplung von Volumen & Kosten:** Durchsatz um **+49,4 %** gesteigert (4,34 Mrd. Tokens / 31,4K Requests) bei nahezu stabilen Gesamtkosten von **$76,79** (+3,1 %).
+- **Deterministisches Prompt Caching:** Stabile **95,6 % Cache Hit Rate**, wodurch die Blended-Stückkosten um **31,0 %** auf **$0,02 / 1M Tokens** gesunken sind.
+- **Empirische Modellauswahl:** **22 Modelle** im produktiven Einsatz evaluiert - ein günstiges, sauber auf den Agent-Harness abgestimmtes Modell übertraf ein deutlich teureres Frontier-Modell sowohl bei der Zuverlässigkeit als auch bei der Lösungsqualität.
+
+→ *Vollständige Architektur-Analyse & Trade-offs: [IT-Systemarchitektur-Repository](https://github.com/scopesfrank/ai-system-architecture)*
+
+</details>
+
 #### Certifications
 Certified AI Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (all 4 certificates)
 

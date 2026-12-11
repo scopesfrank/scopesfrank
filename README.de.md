@@ -33,6 +33,18 @@ Git, Docker, n8n
 | [**ai-use-case-prioritizer**](https://github.com/scopesfrank/ai-use-case-prioritizer) | Priorisiert KI-Use-Cases nach **Wert × Machbarkeit × EU-AI-Act-Risiko**, mit 3-Jahres-ROI-/TCO-Rechner und Sensitivitätsanalyse - ein verbotener (`prohibited`) Use Case ist ein Hard Stop, egal wie gut der Business Case ist. |
 | [**ai-ops-governance**](https://github.com/scopesfrank/ai-ops-governance) | **Governance-as-Code** für ein lokales RAG: Qualitätsschwellen, Eval-CI-Gate, Incident-Prozess und EU-AI-Act-Pflichten (Art. 11/12/14/72/73) werden per Code und Pipeline **durchgesetzt**, nicht nur dokumentiert. |
 
+#### KI-Systemarchitektur & FinOps in der Praxis
+
+![AI-FinOps-Telemetrie](./assets/ai-finops-kpis.png)
+
+Reale 30-Tage-Telemetrie aus einem produktiven Long-Context-Agent-Workflow (~138K Tokens/Request im Schnitt):
+
+- **Entkopplung von Volumen & Kosten:** Durchsatz um **+49,4 %** gesteigert (4,34 Mrd. Tokens / 31,4K Requests) bei nahezu stabilen Gesamtkosten von **$76,79** (+3,1 %).
+- **Deterministisches Prompt Caching:** Stabile **95,6 % Cache Hit Rate**, wodurch die Blended-Stückkosten um **31,0 %** auf **$0,02 / 1M Tokens** gesunken sind.
+- **Empirische Modellauswahl:** **22 Modelle** im produktiven Einsatz evaluiert - ein günstiges, sauber auf den Agent-Harness abgestimmtes Modell übertraf ein deutlich teureres Frontier-Modell sowohl bei der Zuverlässigkeit als auch bei der Lösungsqualität.
+
+→ *Vollständige Architektur-Analyse & Trade-offs: [IT-Systemarchitektur-Repository](https://github.com/scopesfrank/ai-system-architecture)*
+
 #### Zertifizierungen
 Zertifizierter KI-Manager (KI-Governance, EU AI Act, ROI) - Viona/IBB · Scrum & OKR · n8n Academy (alle 4 Zertifikate)
 
