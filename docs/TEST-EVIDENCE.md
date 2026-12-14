@@ -18,11 +18,12 @@ commit SHA, the run timestamp and the **SHA-256 of the raw log** are stored in
 
 ## Additional suites
 
-Further automated test suites (**425** green measured locally; 139 tests + 3
-release gates in the public repositories above, **567** in total) exist in
-**non-public projects** and are
-documented with the same method - raw log + SHA-256 + commit SHA. They are not
-listed here because the code is not public.
+Further automated test suites (**425** green, measured locally on 2026-12-11; 139
+tests + 3 release gates in the public repositories above, **567** in total) exist
+in **non-public projects** and are
+documented with the same method - raw log + SHA-256 + commit SHA. These figures
+come from the author's private projects and are not publicly verifiable, so the
+suites are not listed here because the code is not public.
 
 ## Method / integrity
 
@@ -31,4 +32,4 @@ listed here because the code is not public.
 - **Traceability**: run timestamp + commit timestamp.
 - No local paths, secrets or personal data are published (paths are sanitized).
 
-Tool: `tools/test-evidence/gen_evidence.py` (local, read-only test runs).
+Tool: `gen_evidence.py` - the local, read-only test runner (not part of this repository).
