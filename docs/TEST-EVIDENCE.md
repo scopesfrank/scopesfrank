@@ -1,7 +1,7 @@
 # Test evidence
 
-Every automated run below was executed locally with a fixed command; the result
-is reproducible and bound to a commit. Per repository, the exact command, the
+Every automated run below was executed locally with a fixed command unless noted otherwise;
+the result is reproducible and bound to a commit. Per repository, the exact command, the
 commit SHA, the run timestamp and the **SHA-256 of the raw log** are stored in
 `docs/TEST-EVIDENCE.md` inside that repository.
 
